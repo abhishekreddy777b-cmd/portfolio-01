@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4056 >>
+stream
+BT /F2 16 Tf 48 758 Td (Abhishek Reddy) Tj ET
+BT /F1 10 Tf 48 737 Td (B.Tech AIML Student | Full-Stack Web & IoT Developer) Tj ET
+BT /F1 9 Tf 48 722 Td (Bengaluru, Karnataka | GitHub: github.com/abhishekreddy777b-cmd | LinkedIn: [linkedin.com/in/your-profile]) Tj ET
+BT /F1 9 Tf 48 708 Td (Email: [Email Address] | Phone: [Phone Number]) Tj ET
+BT /F2 11 Tf 48 688 Td (SUMMARY) Tj ET
+BT /F1 9 Tf 48 672 Td (Computer Science & Engineering \(Artificial Intelligence & Machine Learning\) undergraduate at REVA University,) Tj ET
+BT /F1 9 Tf 48 658 Td (Bengaluru, focused on building end-to-end web applications, Augmented Reality \(AR\) interfaces, and embedded) Tj ET
+BT /F1 9 Tf 48 644 Td (IoT hardware prototypes.) Tj ET
+BT /F2 11 Tf 48 624 Td (EDUCATION) Tj ET
+BT /F2 9 Tf 48 608 Td (B.Tech in Artificial Intelligence & Machine Learning \(AIML\) - REVA University, Bengaluru, Karnataka) Tj ET
+BT /F1 9 Tf 48 594 Td (Expected Graduation: [Expected Graduation Year] | CGPA: [CGPA]) Tj ET
+BT /F2 11 Tf 48 574 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9 Tf 48 558 Td (Programming Languages: Python, Java, C Programming \(Foundational / Learning\)) Tj ET
+BT /F1 9 Tf 48 544 Td (Core CS Concepts: Object-Oriented Programming \(OOPs\), Data Structures & Algorithms \(DSA\), DBMS) Tj ET
+BT /F1 9 Tf 48 530 Td (Web & Hardware Tech: Web Application Development, AR Web Integration, CanSat / IoT Prototyping) Tj ET
+BT /F1 9 Tf 48 516 Td (Developer Tools: Git, GitHub \(abhishekreddy777b-cmd\)) Tj ET
+BT /F2 11 Tf 48 496 Td (PROJECTS) Tj ET
+BT /F2 9 Tf 48 480 Td (CanSat Satellite Prototype \(IoT Hardware Project\) [2nd Place - IoT Expo] | [Month, Year]) Tj ET
+BT /F1 9 Tf 48 466 Td (- Designed and built a functional CanSat miniature satellite system for embedded telemetry and sensor-based) Tj ET
+BT /F1 9 Tf 48 452 Td (  data collection, earning 2nd Place at an IoT Expo. \(IoT, Embedded Systems, Telemetry, Sensors, Hardware\)) Tj ET
+BT /F2 9 Tf 48 438 Td (AR Heartbeat Display & Heart Health Prediction Website | [Month, Year]) Tj ET
+BT /F1 9 Tf 48 424 Td (- Developed an interactive web application combining heart health prediction with an Augmented Reality \(AR\)) Tj ET
+BT /F1 9 Tf 48 410 Td (  heartbeat visualization interface. \(WebAR, Machine Learning, Python, Web Development\)) Tj ET
+BT /F2 9 Tf 48 396 Td (Multi-Role Course Management Platform | [Month, Year]) Tj ET
+BT /F1 9 Tf 48 382 Td (- Built a web platform with dedicated workflows for students, teachers, and organizers to publish, manage,) Tj ET
+BT /F1 9 Tf 48 368 Td (  and access educational courses. \(Full-Stack Web, DBMS, Role-Based Access, OOPs\)) Tj ET
+BT /F2 9 Tf 48 354 Td (Scholarships, Stocks & Investment Tips Portal | [Month, Year]) Tj ET
+BT /F1 9 Tf 48 340 Td (- Created an informational web portal aggregating student scholarship opportunities alongside curated stock) Tj ET
+BT /F1 9 Tf 48 326 Td (  market and investment guidance. \(Web Development, FinTech, Information Architecture\)) Tj ET
+BT /F2 9 Tf 48 312 Td (Online Ticket Booking & Engineering Utility Web Applications | [Month, Year]) Tj ET
+BT /F1 9 Tf 48 298 Td (- IPL & Movie Ticket Booking Websites: Event browsing, seat/ticket selection, and booking flows.) Tj ET
+BT /F1 9 Tf 48 284 Td (- IC Engine Efficiency Tester Website: Engineering utility tool to compute IC engine efficiency parameters.) Tj ET
+BT /F1 9 Tf 48 270 Td (- Productivity & Communication Web Apps: Daily Task Manager, To-Do List, Notification & Announcement portal.) Tj ET
+BT /F2 11 Tf 48 250 Td (ACHIEVEMENTS & CERTIFICATIONS) Tj ET
+BT /F1 9 Tf 48 234 Td (- 2nd Place - IoT Expo: Awarded second place for designing and demonstrating a working CanSat prototype.) Tj ET
+BT /F1 9 Tf 48 220 Td (- Active Project Builder: Built and published multiple web and hardware apps on GitHub \(abhishekreddy777b-cmd\).) Tj ET
+BT /F1 9 Tf 48 206 Td (- Python Certifications \(3 Certificates\) - IBM | Data Structures & Algorithms \(DSA\) - Udemy) Tj ET
+BT /F1 9 Tf 48 192 Td (- Hackathon Participation & Completion \(2 Certificates\) - [Event / Organizer Name]) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004359 00000 n 
+0000004429 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4504
+%%EOF
