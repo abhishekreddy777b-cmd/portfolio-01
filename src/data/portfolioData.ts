@@ -165,6 +165,17 @@ export const portfolioData = {
 
   projects: [
     {
+      id: 'campus-guide',
+      title: 'CampusGuide — Multilingual Campus Information Web App',
+      category: 'Full-Stack Web',
+      date: 'Dec 2026',
+      description:
+        'Multilingual (English, Kannada, Hindi, Tamil, Telugu), offline-capable PWA campus information platform for students, parents, and visitors. Built with React, TypeScript, Firebase Auth & Firestore with a three-tier offline resilience chain, Fuse.js situation-first & voice search, an offline emergency panel, and a role-scoped Admin Portal with printable QR sheets.',
+      tags: ['React', 'TypeScript', 'Firebase', 'Tailwind CSS', 'PWA', 'i18next', 'Fuse.js'],
+      githubUrl: 'https://github.com/abhishekreddy777b-cmd/CampusGUIDE',
+      featured: true,
+    },
+    {
       id: 'cansat-satellite-prototype',
       title: 'CanSat Satellite Prototype (IoT Hardware Project)',
       category: 'Hardware & IoT',
